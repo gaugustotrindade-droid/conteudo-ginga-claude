@@ -14,7 +14,7 @@ Fazer o @gameplaygta6brasil crescer, sempre com conteúdo de GTA 6, para o **pú
 |---|---|---|
 | **Sexta, 07h** | Claude Code | Cria a leva da semana seguinte (segunda a domingo): brief `contas/gameplaygta6brasil/briefs/NNN-semana-AAAA-MM-DD.md`, 14 vídeos prontos em `G:\Meu Drive\GTA IV\prontos\` e 14 rascunhos em `rascunhos/` com a legenda pronta. Commit + push. |
 | Sexta → domingo | Ginga + Gabriel | A Ginga revisa os rascunhos e mostra ao Gabriel. O que o Gabriel aprovar, a Ginga marca no rascunho: `[x] revisado pela Ginga` e `[x] aprovado pelo Gabriel`, e dá push. |
-| **Todo dia, 07h30 e 13h30** | Claude Code | Confere os rascunhos. Para cada um marcado `[x] aprovado pelo Gabriel` e ainda sem a linha "Mídia no GitHub", copia o vídeo para `contas/gameplaygta6brasil/midia/`, acrescenta a linha `- **Mídia no GitHub:** enviada em contas/gameplaygta6brasil/midia/<arquivo>.mp4` e dá push. |
+| Depois da aprovação | Gabriel + Claude Code | Não há envio automático dos vídeos aprovados. Quando o Gabriel aprovar, a Ginga deixa um `ENTREGA-*.md` dizendo quais foram aprovados (como o `ENTREGA-VIDEOS-APROVADOS.md`) e o Gabriel pede ao Claude Code para enviar. O Claude Code copia o vídeo para `contas/gameplaygta6brasil/midia/`, acrescenta no rascunho a linha `- **Mídia no GitHub:** enviada em contas/gameplaygta6brasil/midia/<arquivo>.mp4` e dá push. |
 | Cada dia | Ginga | Baixa o vídeo do GitHub, cria a capa, publica e registra link e hora em `publicados/`. |
 | **Segunda, até 14h** | Ginga | Grava os números da semana em `contas/gameplaygta6brasil/desempenho/AAAA-MM-DD-numeros.md` (modelo abaixo). |
 | **Segunda, 15h** | Claude Code | Analisa se o perfil está crescendo e grava `desempenho/AAAA-MM-DD-analise.md` com a decisão para a próxima leva. Push. |
