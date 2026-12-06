@@ -45,5 +45,5 @@ Atenção à conta: de domingo 06/12 até quinta 10/12 são 5 dias, ou seja, 10 
 
 - Status: [x] criados  [ ] revisados pela Ginga  [ ] aprovados  [ ] publicados
 - Arquivos: `contas/gameplaygta6brasil/rascunhos/002-01-2026-12-06-manha.md` até `002-12-2026-12-11-tarde.md` (12 arquivos).
-- Mídia: 002-01 a 002-06 usam os vídeos já prontos (01 a 06). 002-07 a 002-12 ainda precisam ser produzidos, um vídeo novo cada, antes da data de cada um.
+- Mídia: todos os 12 vídeos estão prontos em `G:\Meu Drive\GTA IV\prontos\` (01 a 12, um por conteúdo, na mesma ordem).
 - Hashtags: 5 por legenda (limite do Instagram desde 18/12/2025).
