@@ -1,5 +1,7 @@
 # Rotina semanal — @gameplaygta6brasil (Claude Code + Ginga)
 
+> **PAUSADA desde 10/12/2026, por decisão do Gabriel: a ideia foi engavetada por enquanto.** O Claude Code não cria mais levas (nenhuma leva na sexta 11/12) nem faz a análise de segunda. Volta só quando o Gabriel pedir.
+
 Combinado pelo Gabriel em 06/12/2026. Vale até ele mudar.
 
 ## Objetivo
